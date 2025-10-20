@@ -1,0 +1,262 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Color-Coded Schedule Table</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #e2e9f3; 
+        }
+
+        main.table {
+            width: 85%;
+            height: auto;
+            background-color: #d0d8f3; 
+            border-radius: 0.8rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .table_header {
+            width: 100%;
+            padding: 1rem;
+            background-color: #7a82d4; 
+            text-align: center;
+            font-family: 'Calibri', sans-serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        .table_body {
+            width: 95%;
+            margin: 1rem auto;
+            background-color: white;
+            border-radius: 0.6rem;
+            overflow-x: auto;
+        }
+
+        .table_body::-webkit-scrollbar {
+            width: 0.6rem;
+        }
+
+        .table_body::-webkit-scrollbar-thumb {
+            background-color: #6f7abc; 
+            border-radius: 0.3rem;
+            visibility: hidden;
+        }
+    
+        .table_body::-webkit-scrollbar-thumb:hover {
+            visibility: visible;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        thead th {
+            position: sticky;
+            top: 0;
+            background-color: #d1d9f3; 
+            padding: 0.8rem;
+            text-align: center;
+            font-weight: bold;
+            color: #4a4a4a;
+        }
+
+        thead th[scope="col"] {
+            text-transform: uppercase;
+        }
+
+        tbody td {
+            text-align: center;
+            padding: 0.8rem;
+            color: #555;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #e8e9f7; 
+        }
+
+        tbody tr:hover {
+            background-color: #c8d1f1; 
+            cursor: pointer;
+        }
+
+        /* Major Subjects - CC 101 and CC 102 */
+        .cc101 {
+            background-color: #4e63a1;  /* Darker purple-blue */
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .cc102 {
+            background-color: #3b4e83;  /* Even darker blue */
+            color: #fff;
+            font-weight: bold;
+        }
+
+        /* Other Subjects */
+        .ge5 {
+            background-color: #6b7db6; 
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .ge6 {
+            background-color: #5a6fa6; 
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .ge7 {
+            background-color: #8a92d8; 
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .nstp1 {
+            background-color: #6b7db6; 
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .pathfit1 {
+            background-color: #8a92d8; 
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .free-period {
+            background-color: #e2e9f3; 
+            color: #555;
+            font-style: italic;
+        }
+
+        .lunch-break {
+            background-color: #a0b6d9; 
+            color: #333;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <main class="table">
+        <section class="table_header">
+            <h1>NATHASIA KHANTHASEN'S BSIT 1B SCHEDULE</h1>
+        </section>
+        <section class="table_body">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">TIME</th>
+                        <th scope="col">MONDAY</th>
+                        <th scope="col">TUESDAY</th>
+                        <th scope="col">WEDNESDAY</th>
+                        <th scope="col">THURSDAY</th>
+                        <th scope="col">FRIDAY</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>7-8</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>8-9</td>
+                        <td class="ge5">GE 5</td>
+                        <td class="cc101">CC 101</td>
+                        <td class="cc101">CC 101</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>9-10</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="cc101">CC 101</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>10-11</td>
+                        <td class="ge6">GE 6</td>
+                        <td class="cc101">CC 101</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>11-12</td>
+                        <td class="ge6">GE 6</td>
+                        <td class="ge5">GE 5</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="ge7">GE 7</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>12-1</td>
+                        <td class="lunch-break">Lunch Break</td>
+                        <td class="ge5">GE 5</td>
+                        <td class="lunch-break">Lunch Break</td>
+                        <td class="lunch-break">Lunch Break</td>
+                        <td class="lunch-break">Lunch Break</td>
+                    </tr>
+                    <tr>
+                        <td>1-2</td>
+                        <td class="ge7">GE 7</td>
+                        <td class="ge6">GE 6</td>
+                        <td class="cc102">CC 102</td>
+                        <td class="ge7">GE 7</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>2-3</td>
+                        <td class="cc102">CC 102</td>
+                        <td class="nstp1">NSTP 1</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="pathfit1">PATHFIT 1</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>3-4</td>
+                        <td class="cc102">CC 102</td>
+                        <td class="nstp1">NSTP 1</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="pathfit1">PATHFIT 1</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                    <tr>
+                        <td>4-5</td>
+                        <td class="cc102">CC 102</td>
+                        <td class="nstp1">NSTP 1</td>
+                        <td class="free-period">Free Period</td>
+                        <td class="pathfit1">PATHFIT 1</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
